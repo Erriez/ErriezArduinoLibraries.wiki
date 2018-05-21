@@ -13,6 +13,13 @@ One-wire temperature and humidity sensor with high precision.
 [![DHT22](https://raw.githubusercontent.com/Erriez/ErriezDHT22/master/extras/AM2302_DHT22_sensor.png)](https://github.com/Erriez/ErriezDHT22)
 
 
+### [TM1637](https://github.com/Erriez/ErriezTM1637)  [![Build Status](https://travis-ci.org/Erriez/ErriezTM1637.svg?branch=master)](https://travis-ci.org/Erriez/ErriezTM1637)
+
+2-wire 6x8 LED's and 8x2 key-scan controller.
+
+[![TM1637](https://raw.githubusercontent.com/Erriez/ErriezTM1637/master/extras/TM1637_pins.jpg)](https://github.com/Erriez/ErriezTM1637)
+
+
 ### [TM1638](https://github.com/Erriez/ErriezTM1638)  [![Build Status](https://travis-ci.org/Erriez/ErriezTM1638.svg?branch=master)](https://travis-ci.org/Erriez/ErriezTM1638)
 
 3-wire 10x8 LED's and 8x3 key-scan controller.
