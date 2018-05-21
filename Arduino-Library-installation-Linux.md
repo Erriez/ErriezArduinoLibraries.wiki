@@ -18,7 +18,7 @@ sudo apt-get install git.
 cd ~/Arduino/libraries
 git clone https://github.com/Erriez/Erriez<LIBRARY>.git
 ```
-Note: Replace <LIBRARY> with Erriez library name.
+Note: Replace ```<LIBRARY>``` with Erriez library name.
 
 3. Run the following commands to retrieve the latest updates:
 
