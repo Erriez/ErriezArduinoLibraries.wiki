@@ -45,6 +45,7 @@ I2C high-precision light sensor.
 
 Timestamp library to measure execution duration.
 
+[![Timestamp](https://raw.githubusercontent.com/Erriez/ErriezTimestamp/master/extras/timestamp.png)](https://github.com/Erriez/ErriezTimestamp)
 
 ## Library installation
 * [Windows](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches/wiki/Arduino-Library-installation-Windows)
