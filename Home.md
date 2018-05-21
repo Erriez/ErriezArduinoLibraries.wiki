@@ -1,6 +1,10 @@
 This Wiki contains documentation how to install and use Erriez optimized Arduino libraries.
 
-## Libraries
+* [Erriez Arduino libraries](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches/wiki#erriez-arduino-libraries)
+* [Library installation](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches/wiki/#library-installation)
+
+
+## Erriez Arduino Libraries
 
 ### [DHT22](https://github.com/Erriez/ErriezDHT22)
 
