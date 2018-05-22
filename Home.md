@@ -1,66 +1,7 @@
-This Wiki contains documentation how to install and use Erriez optimized Arduino libraries.
+This Wiki contains documentation how to install and use Erriez examples optimized libraries for Arduino.
 
-* [Erriez Arduino libraries](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches/wiki#erriez-arduino-libraries)
-* [Library installation](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches/wiki/#library-installation)
-
-
-## Erriez Arduino Libraries
-
-### [BH1750](https://github.com/Erriez/ErriezBH1750)  [![Build Status](https://travis-ci.org/Erriez/ErriezBH1750.svg?branch=master)](https://travis-ci.org/Erriez/ErriezBH1750)
-
-I2C high-precision light sensor.
-
-[![BH1750](https://raw.githubusercontent.com/Erriez/ErriezBH1750/master/extras/BH1750.png)](https://github.com/Erriez/ErriezBH1750)
-
-
-### [DHT22](https://github.com/Erriez/ErriezDHT22)  [![Build Status](https://travis-ci.org/Erriez/ErriezDHT22.svg?branch=master)](https://travis-ci.org/Erriez/ErriezDHT22)
-
-One-wire temperature and humidity sensor with high precision.
-
-[![DHT22](https://raw.githubusercontent.com/Erriez/ErriezDHT22/master/extras/AM2302_DHT22_sensor.png)](https://github.com/Erriez/ErriezDHT22)
-
-
-### [LCD Keypad Shield](https://github.com/Erriez/ErriezLCDKeypadShield)  [![Build Status](https://travis-ci.org/Erriez/ErriezLCDKeypadShield.svg?branch=master)](https://travis-ci.org/Erriez/ErriezLCDKeypadShield)
-
-2x16 character and 4 buttons LCD shield for Arduino.
-
-[![LCDKeypadShield](https://raw.githubusercontent.com/Erriez/ErriezLCDKeypadShield/master/extras/LCDKeypadShield_board.png)](https://github.com/Erriez/ErriezLCDKeypadShield)
-
-
-### [Rotary Encoder full step](https://github.com/Erriez/ErriezRotaryEncoderFullStep)  [![Build Status](https://travis-ci.org/Erriez/ErriezRotaryEncoderFullStep.svg?branch=master)](https://travis-ci.org/Erriez/ErriezRotaryEncoderFullStep)
-
-3 speed full step Rotary Encoder.
-
-[![Rotary Encoder full step](https://raw.githubusercontent.com/Erriez/ErriezRotaryEncoderFullStep/master/extras/RotaryEncoder.png)](https://github.com/Erriez/ErriezRotaryEncoderFullStep)
-
-
-### [Rotary Encoder half step](https://github.com/Erriez/ErriezRotaryEncoderHalfStep)  [![Build Status](https://travis-ci.org/Erriez/ErriezRotaryEncoderHalfStep.svg?branch=master)](https://travis-ci.org/Erriez/ErriezRotaryEncoderHalfStep)
-
-3 speed half step Rotary Encoder.
-
-[![Rotary Encoder half step](https://raw.githubusercontent.com/Erriez/ErriezRotaryEncoderHalfStep/master/extras/RotaryEncoder.png)](https://github.com/Erriez/ErriezRotaryEncoderHalfStep)
-
-
-### [Timestamp](https://github.com/Erriez/ErriezTimestamp)  [![Build Status](https://travis-ci.org/Erriez/ErriezTimestamp.svg?branch=master)](https://travis-ci.org/Erriez/ErriezTimestamp)
-
-Timestamp library to measure execution duration.
-
-[![Timestamp](https://raw.githubusercontent.com/Erriez/ErriezTimestamp/master/extras/timestamp.png)](https://github.com/Erriez/ErriezTimestamp)
-
-
-### [TM1637](https://github.com/Erriez/ErriezTM1637)  [![Build Status](https://travis-ci.org/Erriez/ErriezTM1637.svg?branch=master)](https://travis-ci.org/Erriez/ErriezTM1637)
-
-2-wire 6x8 LED's and 8x2 key-scan controller.
-
-[![TM1637](https://raw.githubusercontent.com/Erriez/ErriezTM1637/master/extras/TM1637_pins.jpg)](https://github.com/Erriez/ErriezTM1637)
-
-
-### [TM1638](https://github.com/Erriez/ErriezTM1638)  [![Build Status](https://travis-ci.org/Erriez/ErriezTM1638.svg?branch=master)](https://travis-ci.org/Erriez/ErriezTM1638)
-
-3-wire 10x8 LED's and 8x3 key-scan controller.
-
-[![TM1638](https://raw.githubusercontent.com/Erriez/ErriezTM1638/master/extras/TM1638_pins.jpg)](https://github.com/Erriez/ErriezTM1638)
-
+## Overview of Erriez examples and libraries
+* [Home](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches)
 
 ## Library installation
 * [Windows](https://github.com/Erriez/ErriezArduinoLibrariesAndSketches/wiki/Arduino-Library-installation-Windows)
