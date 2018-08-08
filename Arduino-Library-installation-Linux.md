@@ -1,4 +1,4 @@
-Arduino libraries can be installed in two ways:
+An Erriez Arduino library can be installed in two ways:
 1. Using GIT (Easy to get updates)
 2. Using a ZIP release. (No updates)
 
