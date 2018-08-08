@@ -1,5 +1,3 @@
-# Installation Erriez libraries using GIT
-
 1. Open a command prompt and type the following commands:
 
 ```sh
