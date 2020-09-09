@@ -1,4 +1,4 @@
-This Wiki contains documentation how to install and use Erriez optimized Libraries and Sketches for Arduino.
+This Wiki contains documentation how to install and use Erriez Libraries and examples for Arduino.
 
 ## Home
 * [All Arduino Libraries from Erriez](https://github.com/Erriez/ErriezArduinoLibraries)
